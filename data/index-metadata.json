@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-11-30T22:19:33.895Z",
+  "timestamp": "2026-12-01T06:19:23.253Z",
   "collectionCount": 564,
-  "itemCount": 3802,
+  "itemCount": 3803,
   "sources": {
     "youtube": {
-      "timestamp": "2026-11-30T22:17:49.417Z",
+      "timestamp": "2026-12-01T06:17:42.113Z",
       "playlistCount": 50,
-      "videoCount": 1669
+      "videoCount": 1670
     },
     "patristic_api": {
-      "timestamp": "2026-11-30T22:19:33.630Z",
+      "timestamp": "2026-12-01T06:19:23.023Z",
       "collectionCount": 502,
       "contentCount": 2133
     }
   },
   "contentTypeCounts": {
-    "video": 1669,
+    "video": 1670,
     "lecture": 601,
     "podcast": 1532
   }
