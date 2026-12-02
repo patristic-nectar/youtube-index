@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-02T06:19:55.200Z",
+  "timestamp": "2026-12-02T22:19:11.939Z",
   "collectionCount": 564,
   "itemCount": 3805,
   "sources": {
     "youtube": {
-      "timestamp": "2026-12-02T06:17:42.855Z",
+      "timestamp": "2026-12-02T22:17:52.914Z",
       "playlistCount": 50,
       "videoCount": 1672
     },
     "patristic_api": {
-      "timestamp": "2026-12-02T06:19:54.983Z",
+      "timestamp": "2026-12-02T22:19:11.767Z",
       "collectionCount": 502,
       "contentCount": 2133
     }
